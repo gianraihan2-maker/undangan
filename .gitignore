@@ -1,0 +1,23 @@
+/dist/
+/data/
+*.sqlite*
+*.db*
+node_modules/
+.env*
+*.log
+.wrangler/
+.DS_Store
+
+/rekap-kehadiran*.csv
+
+# Konfigurasi dan hasil deploy lokal
+*.pem
+*.key
+*.pfx
+*.p12
+*.kubeconfig
+kubeconfig
+rendered.yaml
+kubernetes/rendered*.yaml
+__pycache__/
+*.pyc
